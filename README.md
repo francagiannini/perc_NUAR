@@ -75,3 +75,5 @@ The analysis employs a **Marginal Effects** approach to isolate the impact of in
 ## References
 * **Børgesen et al. (2020/2022)**: Parameterization and methodology of the NLES5 model[cite: 4, 146].
 * **Eriksen et al. (2024)**: Generalized NUAR equations and reference leaching[cite: 149].
+
+⚠️ This repository represents a research version created for this specific purpose, independent of any official regulatory tools.
