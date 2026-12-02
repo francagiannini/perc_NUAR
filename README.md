@@ -13,7 +13,7 @@ This advisory note evaluates the influence of soil physical properties on nitrog
 ## NLES5 Model Equations
 Reference leaching (L) is calculated as a function of temporal trends, nitrogen inputs, crop type, and hydrology:
 
-$$L = \tau \,(Y - 1991) + \left(\mu + {\theta_i}N + C\right)^{k} \,(P \cdot S) \,\rho$$
+$$L = \tau \cdot (Y - 1991) + \left(\mu + \theta_i N + C\right)^k \cdot (P \cdot S) \cdot \rho$$
 
 * **Nitrogen (N_func)**: Calculates inputs from topsoil N, mineral N, and organic fertilization.
 * **Crop (C_func)**: Models crop-specific leaching based on current and previous crop history.
